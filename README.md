@@ -69,9 +69,16 @@ Also tested the default localhost address to understand the difference between p
 The repository includes screenshots showing:
 
 1. Website running on `localhost:8080`.
-2. Apache configuration with `Listen 8080`.
-3. SELinux HTTP port configuration.
-4. Browser testing of the localhost connection.
+   <img width="1698" height="846" alt="website photo" src="https://github.com/user-attachments/assets/298883ec-f7ae-44b5-a120-e5560ca4842f" />
+
+3. Apache configuration with `Listen 8080`.
+   <img width="757" height="250" alt="config-httpd" src="https://github.com/user-attachments/assets/2c0c26fc-c1fc-49a5-8ecf-4bedf0c545b3" />
+
+5. SELinux HTTP port configuration.
+   <img width="1710" height="376" alt="config-selinux" src="https://github.com/user-attachments/assets/b0e04c25-d06d-4019-8397-ae5911c20d97" />
+
+7. Browser testing of the localhost connection.
+<img width="1576" height="716" alt="localhost" src="https://github.com/user-attachments/assets/fb32c0a1-cb2a-4e72-9078-b785c56c971b" />
 
 ## Skills Learned
 
